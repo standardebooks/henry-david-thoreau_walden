@@ -31,21 +31,21 @@
 		<dc:title id="title">Walden</dc:title>
 		<meta property="file-as" refines="#title">Walden</meta>
 		<dc:subject id="subject-1">Authors, American--19th century--Biography</dc:subject>
-		<dc:subject id="subject-2">Thoreau, Henry David, 1817-1862--Homes and haunts--Massachusetts--Walden Woods</dc:subject>
-		<dc:subject id="subject-3">Wilderness areas--Massachusetts--Walden Woods</dc:subject>
-		<dc:subject id="subject-4">Natural history--Massachusetts--Walden Woods</dc:subject>
-		<dc:subject id="subject-5">Solitude</dc:subject>
-		<dc:subject id="subject-6">Walden Woods (Mass.)--Social life and customs</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2007100461</meta>
+		<dc:subject id="subject-2">Thoreau, Henry David, 1817-1862--Homes and haunts--Massachusetts--Walden Woods</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Wilderness areas--Massachusetts--Walden Woods</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008113510</meta>
+		<dc:subject id="subject-4">Natural history--Massachusetts--Walden Woods</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008108322</meta>
+		<dc:subject id="subject-5">Solitude</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85124673</meta>
+		<dc:subject id="subject-6">Walden Woods (Mass.)--Social life and customs</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008113509</meta>
 		<meta property="schema:genre">Nonfiction</meta>
